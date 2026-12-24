@@ -38,13 +38,13 @@ jobs:
         run: yarn test:all
 
   security:
-    uses: as-platform/ci-templates/.github/workflows/security.yml@main
+    uses: as-platform/ci-templates/.github/workflows/security.yml@f3a2e501e08293445520569ec593abb7d4fb4165 # main
 
   image:
     needs:
       - ci
       - security
-    uses: as-platform/ci-templates/.github/workflows/image-build.yml@main
+    uses: as-platform/ci-templates/.github/workflows/image-build.yml@f3a2e501e08293445520569ec593abb7d4fb4165 # main
     with:
       name: backstage
       registry: ${{ vars.ZOT_REGISTRY }}
@@ -58,7 +58,7 @@ jobs:
   deploy:
     if: github.event_name == 'push'
     needs: image
-    uses: as-platform/ci-templates/.github/workflows/deploy-bump.yml@main
+    uses: as-platform/ci-templates/.github/workflows/deploy-bump.yml@f3a2e501e08293445520569ec593abb7d4fb4165 # main
     with:
       app: backstage
       tag: ${{ needs.image.outputs.tag }}
