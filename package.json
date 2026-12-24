@@ -48,7 +48,7 @@
     "@yarnpkg/core": "4.9.1",
     "@types/react": "^18",
     "@types/react-dom": "^18",
-    "undici@npm:7.29.0": "7.30.5",
+    "undici@npm:7.29.0": "8.14.1",
     "adm-zip@npm:0.6.0": "0.6.1",
     "ws@npm:8.21.0": "8.23.3",
     "websocket-driver@npm:^0.7.4": "0.8.3"
