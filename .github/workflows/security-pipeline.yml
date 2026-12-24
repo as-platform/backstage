@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   security:
-    uses: as-platform/security-pipeline/.github/workflows/security-pipeline.yml@main
+    uses: as-platform/security-pipeline/.github/workflows/security-pipeline.yml@1935fd6e2b7e23722876bcb81bc64759ef9c5f85 # main
     with:
       raise-failure: true
       disable-trivy-fs: false
