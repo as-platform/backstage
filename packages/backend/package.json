@@ -35,7 +35,7 @@
     "@backstage/plugin-permission-node": "^0.11.5",
     "@backstage/plugin-scaffolder-backend": "^4.2.1",
     "@backstage/plugin-scaffolder-backend-module-github": "^0.10.1",
-    "@backstage/plugin-scaffolder-node": "^0.13.8",
+    "@backstage/plugin-scaffolder-node": "^2.0.0",
     "app": "link:../app",
     "node-gyp": "^10.0.0",
     "pg": "^8.11.3"
