@@ -10,6 +10,13 @@
   ],
   "packageRules": [
     {
+      "description": "Yarn refuses releases younger than npmMinimalAgeGate",
+      "matchPackageNames": [
+        "*"
+      ],
+      "minimumReleaseAge": "7 days"
+    },
+    {
       "description": "Backstage packages move together",
       "matchPackageNames": [
         "@backstage/**"
@@ -24,6 +31,68 @@
       ],
       "enabled": false,
       "minimumReleaseAge": "7 days"
+    },
+    {
+      "description": "Backstage plugins require React 18",
+      "matchPackageNames": [
+        "react",
+        "react-dom",
+        "@types/react",
+        "@types/react-dom"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "enabled": false
+    },
+    {
+      "description": "Backstage plugins require React Router 6",
+      "matchPackageNames": [
+        "react-router",
+        "react-router-dom"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "enabled": false
+    },
+    {
+      "description": "Moving to MUI 5 needs a code migration",
+      "matchPackageNames": [
+        "@material-ui/**"
+      ],
+      "matchUpdateTypes": [
+        "replacement",
+        "major"
+      ],
+      "enabled": false
+    },
+    {
+      "description": "Node major follows the golden node-builder image",
+      "matchPackageNames": [
+        "node"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "enabled": false
+    },
+    {
+      "description": "TypeScript 7 does not install with the Yarn compat patch",
+      "matchPackageNames": [
+        "typescript"
+      ],
+      "allowedVersions": "<6"
+    },
+    {
+      "description": "undici is pinned as a resolution for a transitive dependency",
+      "matchPackageNames": [
+        "undici"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "enabled": false
     }
   ]
 }
