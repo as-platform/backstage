@@ -72,7 +72,7 @@
     },
     {
       "description": "Node major follows the golden node-builder image",
-      "matchPackageNames": [
+      "matchDepNames": [
         "node"
       ],
       "matchUpdateTypes": [
