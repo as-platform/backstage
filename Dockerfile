@@ -32,4 +32,6 @@ COPY app-config.yaml app-config.production.yaml /app/
 ENV NODE_ENV=production
 USER 65532:65532
 EXPOSE 7007
+HEALTHCHECK --interval=30s --timeout=5s --start-period=60s \
+  CMD ["/nodejs/bin/node", "-e", "fetch('http://127.0.0.1:7007/.backstage/health/v1/liveness').then(r => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
 CMD ["packages/backend", "--config", "app-config.yaml", "--config", "app-config.production.yaml"]
