@@ -16,7 +16,7 @@ jobs:
       raise-failure: true
       disable-trivy-fs: false
       disable-trivy-image: false
-      images-for-scan: zot.homelab/apps/backstage:sha-1c8608b@sha256:14009a21fc837b50cb498e88c2d570c8d4bae9e0dd75dc05a8b0bda85ed8d929
+      images-for-scan: zot.homelab/apps/backstage:sha-2485797@sha256:31e555de47efc5c8dfe42d0fe3e9a66b2664ebf16fe6faa748fb89ab4d53f2a7
     secrets:
       zot-user: ${{ secrets.ZOT_USER }}
       zot-password: ${{ secrets.ZOT_PASSWORD }}
