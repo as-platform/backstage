@@ -43,7 +43,8 @@
       "matchUpdateTypes": [
         "major"
       ],
-      "enabled": false
+      "enabled": false,
+      "minimumReleaseAge": "7 days"
     },
     {
       "description": "Backstage plugins require React Router 6",
@@ -54,7 +55,8 @@
       "matchUpdateTypes": [
         "major"
       ],
-      "enabled": false
+      "enabled": false,
+      "minimumReleaseAge": "7 days"
     },
     {
       "description": "Moving to MUI 5 needs a code migration",
@@ -65,7 +67,8 @@
         "replacement",
         "major"
       ],
-      "enabled": false
+      "enabled": false,
+      "minimumReleaseAge": "7 days"
     },
     {
       "description": "Node major follows the golden node-builder image",
@@ -75,14 +78,16 @@
       "matchUpdateTypes": [
         "major"
       ],
-      "enabled": false
+      "enabled": false,
+      "minimumReleaseAge": "7 days"
     },
     {
       "description": "TypeScript 7 does not install with the Yarn compat patch",
       "matchPackageNames": [
         "typescript"
       ],
-      "allowedVersions": "<6"
+      "allowedVersions": "<6",
+      "minimumReleaseAge": "7 days"
     },
     {
       "description": "undici is pinned as a resolution for a transitive dependency",
@@ -92,7 +97,8 @@
       "matchUpdateTypes": [
         "major"
       ],
-      "enabled": false
+      "enabled": false,
+      "minimumReleaseAge": "7 days"
     }
   ]
 }
